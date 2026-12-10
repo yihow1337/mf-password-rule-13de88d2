@@ -1,0 +1,1 @@
+Password must contain at least one character from the list of prohibited characters. The list is unavailable.
